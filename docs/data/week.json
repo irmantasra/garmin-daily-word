@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-11-28": {
-      "date": "2026-11-28",
-      "lt": {
-        "event": "XXXIV eilinė savaitė, Šeštadienis",
-        "reading1": "Apr 22, 1-7",
-        "psalm": "Ps 94, 1-7",
-        "gospel": "Lk 21, 34-36",
-        "line": "Todėl visą laiką budėkite ir melskitės, kad sugebėtumėte išvengti visų būsimųjų nelaimių ir atsilaikyti Žmogaus Sūnaus akivaizdoje“."
-      },
-      "season": "ordinary",
-      "en": {
-        "event": "Saturday of the Thirty-fourth Week in Ordinary Time",
-        "reading1": "Rv 22:1-7",
-        "psalm": "Ps 95:1-2, 3-5, 6-7ab",
-        "gospel": "Lk 21:34-36"
-      }
-    },
     "2026-11-29": {
       "date": "2026-11-29",
       "lt": {
@@ -119,6 +102,23 @@
         "reading1": "Is 29:17-24",
         "psalm": "Ps 27:1, 4, 13-14",
         "gospel": "Mt 9:27-31"
+      }
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "lt": {
+        "event": "I advento savaitė šeštadienis",
+        "reading1": "Iz 30, 19-21. 23-26",
+        "psalm": "Ps 146 (147 A), 1-2. 3-4. 5-6",
+        "gospel": "Mt 9, 35 - 10, 1. 6-8",
+        "line": "Dovanai gavote, dovanai ir duokite!"
+      },
+      "season": "lent",
+      "en": {
+        "event": "Saturday of the First Week of Advent",
+        "reading1": "Is 30:19-21, 23-26",
+        "psalm": "Ps 147:1-2, 3-4, 5-6",
+        "gospel": "Mt 9:35–10:1, 5a, 6-8"
       }
     }
   }
