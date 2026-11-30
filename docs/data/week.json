@@ -1,24 +1,5 @@
 {
   "days": {
-    "2026-11-29": {
-      "date": "2026-11-29",
-      "lt": {
-        "event": "I advento sekmadienis",
-        "reading1": "Iz 63, 16b-17. 19b; 64, 2b-7",
-        "psalm": "Ps 79 (80), 2ac ir 3b. 15-16. 18-19",
-        "reading2": "1 Kor 1, 3-8",
-        "gospel": "Mk 13, 33-37",
-        "line": "Ką sakau jums, sakau ir visiems: budėkite!"
-      },
-      "season": "lent",
-      "en": {
-        "event": "First Sunday of Advent",
-        "reading1": "Is 63:16b-17, 19b; 64:2-7",
-        "psalm": "Ps 80:2-3, 15-16, 18-19",
-        "reading2": "1 Cor 1:3-9",
-        "gospel": "Mk 13:33-37"
-      }
-    },
     "2026-11-30": {
       "date": "2026-11-30",
       "lt": {
@@ -119,6 +100,25 @@
         "reading1": "Is 30:19-21, 23-26",
         "psalm": "Ps 147:1-2, 3-4, 5-6",
         "gospel": "Mt 9:35–10:1, 5a, 6-8"
+      }
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "lt": {
+        "event": "II advento sekmadienis",
+        "reading1": "Iz 40, 1-5. 9-11",
+        "psalm": "Ps 84 (85), 9ab-10. 11-12. 13-14",
+        "reading2": "2 Pt 3, 8-14",
+        "gospel": "Mk 1, 1-8",
+        "line": "Aš jus krikštijau vandeniu, o jis krikštys jus Šventąja Dvasia."
+      },
+      "season": "lent",
+      "en": {
+        "event": "Second Sunday of Advent",
+        "reading1": "Is 40:1-5, 9-11",
+        "psalm": "Ps 85:9-10-11-12, 13-14",
+        "reading2": "2 Pt 3:8-14",
+        "gospel": "Mk 1:1-8"
       }
     }
   }
