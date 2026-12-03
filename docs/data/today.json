@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "lt": {
-    "event": "I advento savaitė antradienis",
-    "reading1": "Iz 11, 1-10",
-    "psalm": "Ps 71 (72), 1-2. 7-8. 12-13. 17",
-    "gospel": "Lk 10, 21-24",
-    "line": "Sakau jums: daugel pranašų ir karalių troško išvysti, ką jūs matote, bet neišvydo, ir išgirsti, ką jūs girdite, bet neišgirdo."
+    "event": "I advento savaitė ketvirtadienis",
+    "reading1": "Iz 26, 1-6",
+    "psalm": "Ps 117 (118), 1 ir 8-9. 19-21. 25-27a",
+    "gospel": "Mt 7, 21. 24-27",
+    "line": "Prapliupo liūtys, ištvino upės, kilo vėjai ir daužėsi į tą namą, ir jis sugriuvo, o jo griuvimas buvo smarkus."
   },
   "season": "lent",
   "en": {
-    "event": "Tuesday of the First Week of Advent",
-    "reading1": "Is 11:1-10",
-    "psalm": "Ps 72:1-2, 7-8, 12-13, 17",
-    "gospel": "Lk 10:21-24"
+    "event": "Memorial of Saint Francis Xavier, Priest",
+    "reading1": "Is 26:1-6",
+    "psalm": "Ps 118:1 and 8-9, 19-21, 25-27a",
+    "gospel": "Mt 7:21, 24-27"
   }
 }
