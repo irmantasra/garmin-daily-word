@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "lt": {
-    "event": "I advento savaitė penktadienis",
-    "reading1": "Iz 29, 17-24",
-    "psalm": "Ps 26 (27), 1. 4. 13-14",
-    "gospel": "Mt 9, 27-31",
-    "line": "Jėzus prigrasė: „Žiūrėkite, kad niekas nesužinotų!“ Tačiau tie išėję išgarsino jį po visą tą kraštą."
+    "event": "I advento savaitė šeštadienis",
+    "reading1": "Iz 30, 19-21. 23-26",
+    "psalm": "Ps 146 (147 A), 1-2. 3-4. 5-6",
+    "gospel": "Mt 9, 35 - 10, 1. 6-8",
+    "line": "Dovanai gavote, dovanai ir duokite!"
   },
   "season": "lent",
   "en": {
-    "event": "Friday of the First Week of Advent",
-    "reading1": "Is 29:17-24",
-    "psalm": "Ps 27:1, 4, 13-14",
-    "gospel": "Mt 9:27-31"
+    "event": "Saturday of the First Week of Advent",
+    "reading1": "Is 30:19-21, 23-26",
+    "psalm": "Ps 147:1-2, 3-4, 5-6",
+    "gospel": "Mt 9:35–10:1, 5a, 6-8"
   }
 }

@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-04": {
-      "date": "2026-12-04",
-      "lt": {
-        "event": "I advento savaitė penktadienis",
-        "reading1": "Iz 29, 17-24",
-        "psalm": "Ps 26 (27), 1. 4. 13-14",
-        "gospel": "Mt 9, 27-31",
-        "line": "Jėzus prigrasė: „Žiūrėkite, kad niekas nesužinotų!“ Tačiau tie išėję išgarsino jį po visą tą kraštą."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Friday of the First Week of Advent",
-        "reading1": "Is 29:17-24",
-        "psalm": "Ps 27:1, 4, 13-14",
-        "gospel": "Mt 9:27-31"
-      }
-    },
     "2026-12-05": {
       "date": "2026-12-05",
       "lt": {
@@ -121,6 +104,23 @@
         "reading1": "Is 41:13-20",
         "psalm": "Ps 145:1 and 9, 10-11, 12-13ab",
         "gospel": "Mt 11:11-15"
+      }
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "lt": {
+        "event": "II advento savaitė penktadienis",
+        "reading1": "Iz 48, 17-19",
+        "psalm": "Ps 1, 1-2. 3. 4 ir 6",
+        "gospel": "Mt 11, 16-19",
+        "line": "Ir vis dėlto išmintis pasiteisina savo darbais."
+      },
+      "season": "lent",
+      "en": {
+        "event": "Friday of the Second Week of Advent",
+        "reading1": "Is 48:17-19",
+        "psalm": "Ps 1:1-2, 3, 4 and 6",
+        "gospel": "Mt 11:16-19"
       }
     }
   }
