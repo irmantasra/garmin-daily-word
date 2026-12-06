@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-05": {
-      "date": "2026-12-05",
-      "lt": {
-        "event": "I advento savaitė šeštadienis",
-        "reading1": "Iz 30, 19-21. 23-26",
-        "psalm": "Ps 146 (147 A), 1-2. 3-4. 5-6",
-        "gospel": "Mt 9, 35 - 10, 1. 6-8",
-        "line": "Dovanai gavote, dovanai ir duokite!"
-      },
-      "season": "lent",
-      "en": {
-        "event": "Saturday of the First Week of Advent",
-        "reading1": "Is 30:19-21, 23-26",
-        "psalm": "Ps 147:1-2, 3-4, 5-6",
-        "gospel": "Mt 9:35–10:1, 5a, 6-8"
-      }
-    },
     "2026-12-06": {
       "date": "2026-12-06",
       "lt": {
@@ -121,6 +104,23 @@
         "reading1": "Is 48:17-19",
         "psalm": "Ps 1:1-2, 3, 4 and 6",
         "gospel": "Mt 11:16-19"
+      }
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "lt": {
+        "event": "II advento savaitė šeštadienis",
+        "reading1": "Sir 48, 1-4. 9-11",
+        "psalm": "Ps 79 (80), 2ac ir 3b. 15-16. 18-19",
+        "gospel": "Mt 17, 10-13",
+        "line": "Taip nuo jų turės kentėti ir Žmogaus Sūnus.“ Tuomet mokiniai suprato jį kalbėjus apie Joną Krikštytoją."
+      },
+      "season": "lent",
+      "en": {
+        "event": "Feast of Our Lady of Guadalupe",
+        "reading1": "Zec 2:14-17",
+        "psalm": "Jdt 13:18bcde, 19",
+        "gospel": "Lk 1:26-38"
       }
     }
   }

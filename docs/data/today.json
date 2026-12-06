@@ -1,17 +1,19 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "lt": {
-    "event": "I advento savaitė šeštadienis",
-    "reading1": "Iz 30, 19-21. 23-26",
-    "psalm": "Ps 146 (147 A), 1-2. 3-4. 5-6",
-    "gospel": "Mt 9, 35 - 10, 1. 6-8",
-    "line": "Dovanai gavote, dovanai ir duokite!"
+    "event": "II advento sekmadienis",
+    "reading1": "Iz 40, 1-5. 9-11",
+    "psalm": "Ps 84 (85), 9ab-10. 11-12. 13-14",
+    "reading2": "2 Pt 3, 8-14",
+    "gospel": "Mk 1, 1-8",
+    "line": "Aš jus krikštijau vandeniu, o jis krikštys jus Šventąja Dvasia."
   },
   "season": "lent",
   "en": {
-    "event": "Saturday of the First Week of Advent",
-    "reading1": "Is 30:19-21, 23-26",
-    "psalm": "Ps 147:1-2, 3-4, 5-6",
-    "gospel": "Mt 9:35–10:1, 5a, 6-8"
+    "event": "Second Sunday of Advent",
+    "reading1": "Is 40:1-5, 9-11",
+    "psalm": "Ps 85:9-10-11-12, 13-14",
+    "reading2": "2 Pt 3:8-14",
+    "gospel": "Mk 1:1-8"
   }
 }
