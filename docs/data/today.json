@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "lt": {
-    "event": "II advento sekmadienis",
-    "reading1": "Iz 40, 1-5. 9-11",
+    "event": "II advento savaitė pirmadienis",
+    "reading1": "Iz 35, 1-10",
     "psalm": "Ps 84 (85), 9ab-10. 11-12. 13-14",
-    "reading2": "2 Pt 3, 8-14",
-    "gospel": "Mk 1, 1-8",
-    "line": "Aš jus krikštijau vandeniu, o jis krikštys jus Šventąja Dvasia."
+    "gospel": "Lk 5, 17-26",
+    "line": "Apimti baimės, jie kalbėjo: „Šiandien matėme nuostabių dalykų."
   },
   "season": "lent",
   "en": {
-    "event": "Second Sunday of Advent",
-    "reading1": "Is 40:1-5, 9-11",
-    "psalm": "Ps 85:9-10-11-12, 13-14",
-    "reading2": "2 Pt 3:8-14",
-    "gospel": "Mk 1:1-8"
+    "event": "Memorial of Saint Ambrose, Bishop and Doctor of the Church",
+    "reading1": "Is 35:1-10",
+    "psalm": "Ps 85:9ab and 10, 11-12, 13-14",
+    "gospel": "Lk 5:17-26"
   }
 }

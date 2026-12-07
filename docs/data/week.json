@@ -1,24 +1,5 @@
 {
   "days": {
-    "2026-12-06": {
-      "date": "2026-12-06",
-      "lt": {
-        "event": "II advento sekmadienis",
-        "reading1": "Iz 40, 1-5. 9-11",
-        "psalm": "Ps 84 (85), 9ab-10. 11-12. 13-14",
-        "reading2": "2 Pt 3, 8-14",
-        "gospel": "Mk 1, 1-8",
-        "line": "Aš jus krikštijau vandeniu, o jis krikštys jus Šventąja Dvasia."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Second Sunday of Advent",
-        "reading1": "Is 40:1-5, 9-11",
-        "psalm": "Ps 85:9-10-11-12, 13-14",
-        "reading2": "2 Pt 3:8-14",
-        "gospel": "Mk 1:1-8"
-      }
-    },
     "2026-12-07": {
       "date": "2026-12-07",
       "lt": {
@@ -121,6 +102,21 @@
         "reading1": "Zec 2:14-17",
         "psalm": "Jdt 13:18bcde, 19",
         "gospel": "Lk 1:26-38"
+      }
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "lt": {
+        "event": "III advento sekmadienis",
+        "reading1": "Iz 61, 1-2a. 10-11",
+        "psalm": "Lk 1, 47-48. 49-50. 53-54.",
+        "reading2": "1 Tes 5, 16-24",
+        "gospel": "Jn 1, 6-8. 19-28",
+        "line": "O tarp jūsų stovi tas, kurio jūs nepažįstate, kuris po manęs ateis, – jam aš nevertas atrišti kurpių dirželio.“ Tai atsitiko Betanijoje, anapus Jordano, kur Jonas krikštijo."
+      },
+      "season": "lent",
+      "en": {
+        "error": "HTTP Error 403: Forbidden"
       }
     }
   }
