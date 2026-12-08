@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-07": {
-      "date": "2026-12-07",
-      "lt": {
-        "event": "II advento savaitė pirmadienis",
-        "reading1": "Iz 35, 1-10",
-        "psalm": "Ps 84 (85), 9ab-10. 11-12. 13-14",
-        "gospel": "Lk 5, 17-26",
-        "line": "Apimti baimės, jie kalbėjo: „Šiandien matėme nuostabių dalykų."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Memorial of Saint Ambrose, Bishop and Doctor of the Church",
-        "reading1": "Is 35:1-10",
-        "psalm": "Ps 85:9ab and 10, 11-12, 13-14",
-        "gospel": "Lk 5:17-26"
-      }
-    },
     "2026-12-08": {
       "date": "2026-12-08",
       "lt": {
@@ -117,6 +100,23 @@
       "season": "lent",
       "en": {
         "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "lt": {
+        "event": "III advento savaitė pirmadienis",
+        "reading1": "Sk 24, 2-7. 15-17a",
+        "psalm": "Ps 24 (25), 4bc-5ab. 6-7bc. 8-9",
+        "gospel": "Mt 21, 23-27",
+        "line": "Iš dangaus ar iš žmonių?“ Jie samprotavo: „Jei pasakysime – iš dangaus, jis mums prikiš: ‘Tai kodėl juo netikėjote?’ O jei pasakysime – iš žmonių, reikės bijoti minios, nes visi la"
+      },
+      "season": "lent",
+      "en": {
+        "event": "Memorial of Saint John of the Cross, Priest and Doctor of the Church",
+        "reading1": "Nm 24:2-7, 15-17a",
+        "psalm": "Ps 25:4-5ab, 6 and 7bc, 8-9",
+        "gospel": "Mt 21:23-27"
       }
     }
   }
