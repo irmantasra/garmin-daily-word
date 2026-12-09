@@ -10,6 +10,10 @@
   },
   "season": "lent",
   "en": {
-    "error": "HTTP Error 403: Forbidden"
+    "event": "Third Sunday of Advent",
+    "reading1": "Is 61:1-2a, 10-11",
+    "psalm": "Lk 1:46-48, 49-50, 53-54",
+    "reading2": "1 Thes 5:16-24",
+    "gospel": "Jn 1:6-8, 19-28"
   }
 }
