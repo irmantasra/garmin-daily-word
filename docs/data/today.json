@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "lt": {
-    "event": "II advento savaitė trečiadienis",
-    "reading1": "Iz 40, 25-31",
-    "psalm": "Ps 102 (103), 1-2. 3-4. 8 ir 10",
-    "gospel": "Mt 11, 28-30",
-    "line": "Mano jungas švelnus, mano našta lengva."
+    "event": "II advento savaitė ketvirtadienis",
+    "reading1": "Iz 41, 13-20",
+    "psalm": "Ps 144 (145), 1 ir 9. 10-11. 12-13ab",
+    "gospel": "Mt 11, 11-15",
+    "line": "Kas turi ausis, teklauso!"
   },
   "season": "lent",
   "en": {
-    "event": "Wednesday of the Second Week of Advent",
-    "reading1": "Is 40:25-31",
-    "psalm": "Ps 103:1-2, 3-4, 8 and 10",
-    "gospel": "Mt 11:28-30"
+    "event": "Thursday of the Second Week of Advent",
+    "reading1": "Is 41:13-20",
+    "psalm": "Ps 145:1 and 9, 10-11, 12-13ab",
+    "gospel": "Mt 11:11-15"
   }
 }

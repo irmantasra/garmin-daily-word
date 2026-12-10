@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-09": {
-      "date": "2026-12-09",
-      "lt": {
-        "event": "II advento savaitė trečiadienis",
-        "reading1": "Iz 40, 25-31",
-        "psalm": "Ps 102 (103), 1-2. 3-4. 8 ir 10",
-        "gospel": "Mt 11, 28-30",
-        "line": "Mano jungas švelnus, mano našta lengva."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Wednesday of the Second Week of Advent",
-        "reading1": "Is 40:25-31",
-        "psalm": "Ps 103:1-2, 3-4, 8 and 10",
-        "gospel": "Mt 11:28-30"
-      }
-    },
     "2026-12-10": {
       "date": "2026-12-10",
       "lt": {
@@ -119,6 +102,23 @@
         "reading1": "Zep 3:1-2, 9-13",
         "psalm": "Ps 34:2-3, 6-7, 17-18, 19 and 23",
         "gospel": "Mt 21:28-32"
+      }
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "lt": {
+        "event": "III advento savaitė trečiadienis",
+        "reading1": "Iz 45, 6b-8. 18. 21b-25",
+        "psalm": "Ps 84 (85), 9ab-10. 11-12. 13-14",
+        "gospel": "Lk 7, 19-23",
+        "line": "Ir palaimintas, kas nepasipiktins manimi."
+      },
+      "season": "lent",
+      "en": {
+        "event": "Wednesday of the Third Week of Advent",
+        "reading1": "Is 45:6c-8, 18, 21c-25",
+        "psalm": "Ps 85:9ab, 10, 11-12, 13-14",
+        "gospel": "Lk 7:18b-23"
       }
     }
   }
