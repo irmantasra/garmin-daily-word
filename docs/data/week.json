@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-10": {
-      "date": "2026-12-10",
-      "lt": {
-        "event": "II advento savaitė ketvirtadienis",
-        "reading1": "Iz 41, 13-20",
-        "psalm": "Ps 144 (145), 1 ir 9. 10-11. 12-13ab",
-        "gospel": "Mt 11, 11-15",
-        "line": "Kas turi ausis, teklauso!"
-      },
-      "season": "lent",
-      "en": {
-        "event": "Thursday of the Second Week of Advent",
-        "reading1": "Is 41:13-20",
-        "psalm": "Ps 145:1 and 9, 10-11, 12-13ab",
-        "gospel": "Mt 11:11-15"
-      }
-    },
     "2026-12-11": {
       "date": "2026-12-11",
       "lt": {
@@ -119,6 +102,20 @@
         "reading1": "Is 45:6c-8, 18, 21c-25",
         "psalm": "Ps 85:9ab, 10, 11-12, 13-14",
         "gospel": "Lk 7:18b-23"
+      }
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "lt": {
+        "event": "gruodžio 17 d.",
+        "reading1": "Pr 49, 2. 8-10",
+        "psalm": "Ps 71 (72), 1-2. 3-4ab. 7-8. 17.",
+        "gospel": "Mt 1, 1-17",
+        "line": "Taigi nuo Abraomo iki Dovydo iš viso keturiolika kartų, nuo Dovydo iki ištrėmimo į Babiloniją keturiolika kartų ir nuo ištrėmimo į Babiloniją iki Kristaus keturiolika kartų."
+      },
+      "season": "lent",
+      "en": {
+        "error": "HTTP Error 403: Forbidden"
       }
     }
   }
