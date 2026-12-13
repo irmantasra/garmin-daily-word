@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-12": {
-      "date": "2026-12-12",
-      "lt": {
-        "event": "II advento savaitė šeštadienis",
-        "reading1": "Sir 48, 1-4. 9-11",
-        "psalm": "Ps 79 (80), 2ac ir 3b. 15-16. 18-19",
-        "gospel": "Mt 17, 10-13",
-        "line": "Taip nuo jų turės kentėti ir Žmogaus Sūnus.“ Tuomet mokiniai suprato jį kalbėjus apie Joną Krikštytoją."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Feast of Our Lady of Guadalupe",
-        "reading1": "Zec 2:14-17",
-        "psalm": "Jdt 13:18bcde, 19",
-        "gospel": "Lk 1:26-38"
-      }
-    },
     "2026-12-13": {
       "date": "2026-12-13",
       "lt": {
@@ -98,7 +81,10 @@
       },
       "season": "lent",
       "en": {
-        "error": "HTTP Error 403: Forbidden"
+        "event": "Thursday of the Third Week of Advent",
+        "reading1": "Gn 49:2, 8-10",
+        "psalm": "Ps 72:1-2, 3-4ab, 7-8, 17",
+        "gospel": "Mt 1:1-17"
       }
     },
     "2026-12-18": {
@@ -116,6 +102,23 @@
         "reading1": "Jer 23:5-8",
         "psalm": "Ps 72:1-2, 12-13, 18-19",
         "gospel": "Mt 1:18-25"
+      }
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "lt": {
+        "event": "gruodžio 19 d.",
+        "reading1": "Ts 13, 2-7. 24-25a",
+        "psalm": "Ps 70 (71), 3-4a. 5-6ab. 16-17.",
+        "gospel": "Lk 1, 5-25",
+        "line": "Praslinkus kiek laiko, jo žmona Elzbieta tapo nėščia ir penkis mėnesius slėpėsi, sakydama: „Tai Viešpats man davė; jis dabar teikėsi atimti mano pažeminimą žmonių akyse."
+      },
+      "season": "lent",
+      "en": {
+        "event": "Saturday of the Third Week of Advent",
+        "reading1": "Jgs 13:2-7, 24-25a",
+        "psalm": "Ps 71:3-4a, 5-6ab, 16-17",
+        "gospel": "Lk 1:5-25"
       }
     }
   }

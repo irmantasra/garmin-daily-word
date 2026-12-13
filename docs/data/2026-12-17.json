@@ -9,6 +9,9 @@
   },
   "season": "lent",
   "en": {
-    "error": "HTTP Error 403: Forbidden"
+    "event": "Thursday of the Third Week of Advent",
+    "reading1": "Gn 49:2, 8-10",
+    "psalm": "Ps 72:1-2, 3-4ab, 7-8, 17",
+    "gospel": "Mt 1:1-17"
   }
 }

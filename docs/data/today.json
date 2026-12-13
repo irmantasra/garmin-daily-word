@@ -1,17 +1,19 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "lt": {
-    "event": "II advento savaitė šeštadienis",
-    "reading1": "Sir 48, 1-4. 9-11",
-    "psalm": "Ps 79 (80), 2ac ir 3b. 15-16. 18-19",
-    "gospel": "Mt 17, 10-13",
-    "line": "Taip nuo jų turės kentėti ir Žmogaus Sūnus.“ Tuomet mokiniai suprato jį kalbėjus apie Joną Krikštytoją."
+    "event": "III advento sekmadienis",
+    "reading1": "Iz 61, 1-2a. 10-11",
+    "psalm": "Lk 1, 47-48. 49-50. 53-54.",
+    "reading2": "1 Tes 5, 16-24",
+    "gospel": "Jn 1, 6-8. 19-28",
+    "line": "O tarp jūsų stovi tas, kurio jūs nepažįstate, kuris po manęs ateis, – jam aš nevertas atrišti kurpių dirželio.“ Tai atsitiko Betanijoje, anapus Jordano, kur Jonas krikštijo."
   },
   "season": "lent",
   "en": {
-    "event": "Feast of Our Lady of Guadalupe",
-    "reading1": "Zec 2:14-17",
-    "psalm": "Jdt 13:18bcde, 19",
-    "gospel": "Lk 1:26-38"
+    "event": "Third Sunday of Advent",
+    "reading1": "Is 61:1-2a, 10-11",
+    "psalm": "Lk 1:46-48, 49-50, 53-54",
+    "reading2": "1 Thes 5:16-24",
+    "gospel": "Jn 1:6-8, 19-28"
   }
 }
