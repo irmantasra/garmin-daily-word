@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "lt": {
-    "event": "III advento sekmadienis",
-    "reading1": "Iz 61, 1-2a. 10-11",
-    "psalm": "Lk 1, 47-48. 49-50. 53-54.",
-    "reading2": "1 Tes 5, 16-24",
-    "gospel": "Jn 1, 6-8. 19-28",
-    "line": "O tarp jūsų stovi tas, kurio jūs nepažįstate, kuris po manęs ateis, – jam aš nevertas atrišti kurpių dirželio.“ Tai atsitiko Betanijoje, anapus Jordano, kur Jonas krikštijo."
+    "event": "III advento savaitė pirmadienis",
+    "reading1": "Sk 24, 2-7. 15-17a",
+    "psalm": "Ps 24 (25), 4bc-5ab. 6-7bc. 8-9",
+    "gospel": "Mt 21, 23-27",
+    "line": "Iš dangaus ar iš žmonių?“ Jie samprotavo: „Jei pasakysime – iš dangaus, jis mums prikiš: ‘Tai kodėl juo netikėjote?’ O jei pasakysime – iš žmonių, reikės bijoti minios, nes visi la"
   },
   "season": "lent",
   "en": {
-    "event": "Third Sunday of Advent",
-    "reading1": "Is 61:1-2a, 10-11",
-    "psalm": "Lk 1:46-48, 49-50, 53-54",
-    "reading2": "1 Thes 5:16-24",
-    "gospel": "Jn 1:6-8, 19-28"
+    "event": "Memorial of Saint John of the Cross, Priest and Doctor of the Church",
+    "reading1": "Nm 24:2-7, 15-17a",
+    "psalm": "Ps 25:4-5ab, 6 and 7bc, 8-9",
+    "gospel": "Mt 21:23-27"
   }
 }
