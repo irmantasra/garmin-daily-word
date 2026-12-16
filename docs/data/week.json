@@ -1,39 +1,5 @@
 {
   "days": {
-    "2026-12-14": {
-      "date": "2026-12-14",
-      "lt": {
-        "event": "III advento savaitė pirmadienis",
-        "reading1": "Sk 24, 2-7. 15-17a",
-        "psalm": "Ps 24 (25), 4bc-5ab. 6-7bc. 8-9",
-        "gospel": "Mt 21, 23-27",
-        "line": "Iš dangaus ar iš žmonių?“ Jie samprotavo: „Jei pasakysime – iš dangaus, jis mums prikiš: ‘Tai kodėl juo netikėjote?’ O jei pasakysime – iš žmonių, reikės bijoti minios, nes visi la"
-      },
-      "season": "lent",
-      "en": {
-        "event": "Memorial of Saint John of the Cross, Priest and Doctor of the Church",
-        "reading1": "Nm 24:2-7, 15-17a",
-        "psalm": "Ps 25:4-5ab, 6 and 7bc, 8-9",
-        "gospel": "Mt 21:23-27"
-      }
-    },
-    "2026-12-15": {
-      "date": "2026-12-15",
-      "lt": {
-        "event": "III advento savaitė antradienis",
-        "reading1": "Sof 3, 1-2. 9-13",
-        "psalm": "Ps 33 (34), 2-3. 6-7. 17-18. 19 ir 23",
-        "gospel": "Mt 21, 28-32",
-        "line": "Bet jūs, nors tai matėte, nė vėliau neapsigalvojote ir netikėjote juo."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Tuesday of the Third Week of Advent",
-        "reading1": "Zep 3:1-2, 9-13",
-        "psalm": "Ps 34:2-3, 6-7, 17-18, 19 and 23",
-        "gospel": "Mt 21:28-32"
-      }
-    },
     "2026-12-16": {
       "date": "2026-12-16",
       "lt": {
@@ -119,6 +85,37 @@
         "psalm": "Ps 89:2-3, 4-5, 27, 29",
         "reading2": "Rom 16:25-27",
         "gospel": "Lk 1:26-38"
+      }
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "lt": {
+        "event": "gruodžio 21 d.",
+        "reading1": "Gg 2, 8-14",
+        "psalm": "Ps 32 (33), 2-3. 11-12. 20-21.",
+        "gospel": "Lk 1, 39-45",
+        "line": "Laiminga įtikėjusi, jog išsipildys, kas Viešpaties jai pasakyta."
+      },
+      "season": "lent",
+      "en": {
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "lt": {
+        "event": "gruodžio 22 d.",
+        "reading1": "1 Sam 1, 24-28",
+        "psalm": "1 Sam 2, 1. 4-5. 6-7. 8abcd.",
+        "gospel": "Lk 1, 46-56",
+        "line": "Jis ištiesė pagalbos ranką savo tarnui Izraeliui, kad minėtų jo gailestingumą, kaip buvo žadėjęs mūsų protėviams – Abraomui ir jo palikuonims per amžius.“ Marija prabuvo pas Elzbie"
+      },
+      "season": "lent",
+      "en": {
+        "event": "Tuesday of the Fourth Week of Advent",
+        "reading1": "1 Sm 1:24-28",
+        "psalm": "1 Sm 2:1, 4-5, 6-7, 8abcd",
+        "gospel": "Lk 1:46-56"
       }
     }
   }
