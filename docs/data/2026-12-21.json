@@ -9,6 +9,9 @@
   },
   "season": "lent",
   "en": {
-    "error": "HTTP Error 403: Forbidden"
+    "event": "Monday of the Fourth Week of Advent",
+    "reading1": "Sg 2:8-14",
+    "psalm": "Ps 33:2-3, 11-12, 20-21",
+    "gospel": "Lk 1:39-45"
   }
 }
