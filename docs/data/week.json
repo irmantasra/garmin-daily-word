@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-17": {
-      "date": "2026-12-17",
-      "lt": {
-        "event": "gruodžio 17 d.",
-        "reading1": "Pr 49, 2. 8-10",
-        "psalm": "Ps 71 (72), 1-2. 3-4ab. 7-8. 17.",
-        "gospel": "Mt 1, 1-17",
-        "line": "Taigi nuo Abraomo iki Dovydo iš viso keturiolika kartų, nuo Dovydo iki ištrėmimo į Babiloniją keturiolika kartų ir nuo ištrėmimo į Babiloniją iki Kristaus keturiolika kartų."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Thursday of the Third Week of Advent",
-        "reading1": "Gn 49:2, 8-10",
-        "psalm": "Ps 72:1-2, 3-4ab, 7-8, 17",
-        "gospel": "Mt 1:1-17"
-      }
-    },
     "2026-12-18": {
       "date": "2026-12-18",
       "lt": {
@@ -119,6 +102,23 @@
         "reading1": "Mal 3:1-4, 23-24",
         "psalm": "Ps 25:4-5ab, 8-9, 10 and 14",
         "gospel": "Lk 1:57-66"
+      }
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "lt": {
+        "event": "gruodžio 24 d.",
+        "reading1": "2 Sam 7, 1-5. 8b-12. 14a. 16",
+        "psalm": "Ps 88 (89), 2-3. 4-5. 27 ir 29.",
+        "gospel": "Lk 1, 67-79",
+        "line": "Dėl širdingiausio mūsų Dievo gailestingumo mus aplankė šviesa iš aukštybių, kad apšviestų tūnančius tamsoje ir mirties ūksmėje, kad mūsų žingsnius pakreiptų į ramybės kelią ."
+      },
+      "season": "lent",
+      "en": {
+        "event": "Thursday of the Fourth Week of Advent",
+        "reading1": "2 Sm 7:1-5, 8b-12, 14a, 16",
+        "psalm": "Ps 89:2-3, 4-5, 27 and 29",
+        "gospel": "Lk 1:67-79"
       }
     }
   }

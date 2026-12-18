@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "lt": {
-    "event": "gruodžio 17 d.",
-    "reading1": "Pr 49, 2. 8-10",
-    "psalm": "Ps 71 (72), 1-2. 3-4ab. 7-8. 17.",
-    "gospel": "Mt 1, 1-17",
-    "line": "Taigi nuo Abraomo iki Dovydo iš viso keturiolika kartų, nuo Dovydo iki ištrėmimo į Babiloniją keturiolika kartų ir nuo ištrėmimo į Babiloniją iki Kristaus keturiolika kartų."
+    "event": "gruodžio 18 d.",
+    "reading1": "Jer 23, 5-8",
+    "psalm": "Ps 71 (72), 1-2. 12-13. 18-19.",
+    "gospel": "Mt 1, 18-24",
+    "line": "Ji pagimdys sūnų, kuriam tu duosi Jėzaus vardą, nes jis išgelbės savo tautą iš nuodėmių.“ Visa tai įvyko, kad išsipildytų Viešpaties žodžiai, pasakyti per pranašą: Štai mergelė neš"
   },
   "season": "lent",
   "en": {
-    "event": "Thursday of the Third Week of Advent",
-    "reading1": "Gn 49:2, 8-10",
-    "psalm": "Ps 72:1-2, 3-4ab, 7-8, 17",
-    "gospel": "Mt 1:1-17"
+    "event": "Friday of the Third Week of Advent",
+    "reading1": "Jer 23:5-8",
+    "psalm": "Ps 72:1-2, 12-13, 18-19",
+    "gospel": "Mt 1:18-25"
   }
 }
