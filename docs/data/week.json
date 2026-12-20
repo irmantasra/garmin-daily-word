@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-19": {
-      "date": "2026-12-19",
-      "lt": {
-        "event": "gruodžio 19 d.",
-        "reading1": "Ts 13, 2-7. 24-25a",
-        "psalm": "Ps 70 (71), 3-4a. 5-6ab. 16-17.",
-        "gospel": "Lk 1, 5-25",
-        "line": "Praslinkus kiek laiko, jo žmona Elzbieta tapo nėščia ir penkis mėnesius slėpėsi, sakydama: „Tai Viešpats man davė; jis dabar teikėsi atimti mano pažeminimą žmonių akyse."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Saturday of the Third Week of Advent",
-        "reading1": "Jgs 13:2-7, 24-25a",
-        "psalm": "Ps 71:3-4a, 5-6ab, 16-17",
-        "gospel": "Lk 1:5-25"
-      }
-    },
     "2026-12-20": {
       "date": "2026-12-20",
       "lt": {
@@ -116,7 +99,24 @@
       },
       "season": "festive",
       "en": {
-        "event": "The Nativity of the Lord (Christmas)"
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "lt": {
+        "event": "Gruodžio 26 d., Šv. Steponas (Š)",
+        "reading1": "Apd 6, 8-10; 7, 54-59",
+        "psalm": "Ps 30, 3-4. 6. 8. 16-17",
+        "gospel": "Mt 10, 17-22",
+        "line": "Bet kas ištvers iki galo, bus išgelbėtas“."
+      },
+      "season": "festive",
+      "en": {
+        "event": "Feast of Saint Stephen, First Martyr",
+        "reading1": "Acts 6:8-10; 7:54-59",
+        "psalm": "Ps 31:3cd-4, 6 and 8ab, 16bc and 17",
+        "gospel": "Mt 10:17-22"
       }
     }
   }
