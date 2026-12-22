@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-21": {
-      "date": "2026-12-21",
-      "lt": {
-        "event": "gruodžio 21 d.",
-        "reading1": "Gg 2, 8-14",
-        "psalm": "Ps 32 (33), 2-3. 11-12. 20-21.",
-        "gospel": "Lk 1, 39-45",
-        "line": "Laiminga įtikėjusi, jog išsipildys, kas Viešpaties jai pasakyta."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Monday of the Fourth Week of Advent",
-        "reading1": "Sg 2:8-14",
-        "psalm": "Ps 33:2-3, 11-12, 20-21",
-        "gospel": "Lk 1:39-45"
-      }
-    },
     "2026-12-22": {
       "date": "2026-12-22",
       "lt": {
@@ -117,6 +100,23 @@
         "psalm": "Ps 128:1-2, 3, 4-5.",
         "reading2": "Col 3:12-21",
         "gospel": "Lk 2:22-40"
+      }
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "lt": {
+        "event": "Gruodžio 28 d., Šv. Nekaltieji vaikeliai (S)",
+        "reading1": "1 Jn 1, 5-2, 2",
+        "psalm": "Ps 123, 2-8",
+        "gospel": "Mt 2, 13-18",
+        "line": "Tuomet išsipildė pranašo Jeremijo žodžiai: „Pasigirdo šauksmas Ramoje, garsios dejonės ir aimanos: tai Rachelė rauda savo vaikų: ir niekas jau jos nepaguos, nes jų nebėra“."
+      },
+      "season": "festive",
+      "en": {
+        "event": "Feast of the Holy Innocents, Martyrs",
+        "reading1": "1 Jn 1:5—2:2",
+        "psalm": "Ps 124:2-3, 4-5, 7cd-8",
+        "gospel": "Mt 2:13-18"
       }
     }
   }
