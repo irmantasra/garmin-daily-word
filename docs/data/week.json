@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-22": {
-      "date": "2026-12-22",
-      "lt": {
-        "event": "gruodžio 22 d.",
-        "reading1": "1 Sam 1, 24-28",
-        "psalm": "1 Sam 2, 1. 4-5. 6-7. 8abcd.",
-        "gospel": "Lk 1, 46-56",
-        "line": "Jis ištiesė pagalbos ranką savo tarnui Izraeliui, kad minėtų jo gailestingumą, kaip buvo žadėjęs mūsų protėviams – Abraomui ir jo palikuonims per amžius.“ Marija prabuvo pas Elzbie"
-      },
-      "season": "lent",
-      "en": {
-        "event": "Tuesday of the Fourth Week of Advent",
-        "reading1": "1 Sm 1:24-28",
-        "psalm": "1 Sm 2:1, 4-5, 6-7, 8abcd",
-        "gospel": "Lk 1:46-56"
-      }
-    },
     "2026-12-23": {
       "date": "2026-12-23",
       "lt": {
@@ -117,6 +100,23 @@
         "reading1": "1 Jn 1:5—2:2",
         "psalm": "Ps 124:2-3, 4-5, 7cd-8",
         "gospel": "Mt 2:13-18"
+      }
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "lt": {
+        "event": "gruodžio 29 d. kalėdų penktoji diena",
+        "reading1": "1 Jn 2, 3-11",
+        "psalm": "Ps 95 (96), 1-2a. 2b-3. 5b-6.",
+        "gospel": "Lk 2, 22-35",
+        "line": "Jis bus prieštaravimo ženklas, – ir tavo pačios sielą pervers kalavijas, – kad būtų atskleistos daugelio širdžių mintys."
+      },
+      "season": "festive",
+      "en": {
+        "event": "The Fifth Day in the Octave of Christmas",
+        "reading1": "1 Jn 2:3-11",
+        "psalm": "Ps 96:1-2a, 2b-3, 5b-6",
+        "gospel": "Lk 2:22-35"
       }
     }
   }
