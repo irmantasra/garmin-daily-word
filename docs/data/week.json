@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-23": {
-      "date": "2026-12-23",
-      "lt": {
-        "event": "gruodžio 23 d.",
-        "reading1": "Mal 3, 1-4. 23-24",
-        "psalm": "Ps 24 (25), 4bc-5ab. 8-9. 10 ir 14.",
-        "gospel": "Lk 1, 57-66",
-        "line": "Visi girdėjusieji dėjosi tai į širdį ir klausinėjo: „Kaip manai, kas bus iš to vaiko?“ Jį tikrai globojo Viešpaties ranka."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Wednesday of the Fourth Week of Advent",
-        "reading1": "Mal 3:1-4, 23-24",
-        "psalm": "Ps 25:4-5ab, 8-9, 10 and 14",
-        "gospel": "Lk 1:57-66"
-      }
-    },
     "2026-12-24": {
       "date": "2026-12-24",
       "lt": {
@@ -46,7 +29,7 @@
       },
       "season": "festive",
       "en": {
-        "event": "The Nativity of the Lord (Christmas)"
+        "error": "HTTP Error 403: Forbidden"
       }
     },
     "2026-12-26": {
@@ -117,6 +100,20 @@
         "reading1": "1 Jn 2:3-11",
         "psalm": "Ps 96:1-2a, 2b-3, 5b-6",
         "gospel": "Lk 2:22-35"
+      }
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "lt": {
+        "event": "gruodžio 30 d. kalėdų šeštoji diena",
+        "reading1": "1 Jn 2, 12-17",
+        "psalm": "Ps 95 (96), 7-8a. 8b-9. 10",
+        "gospel": "Lk 2, 36-40",
+        "line": "Vaikelis augo ir stiprėjo; jis darėsi pilnas išminties, ir Dievo malonė buvo su juo."
+      },
+      "season": "festive",
+      "en": {
+        "error": "HTTP Error 403: Forbidden"
       }
     }
   }
