@@ -9,6 +9,9 @@
   },
   "season": "festive",
   "en": {
-    "error": "HTTP Error 403: Forbidden"
+    "event": "The Sixth Day in the Octave of Christmas",
+    "reading1": "1 Jn 2:12-17",
+    "psalm": "Ps 96:7-8a, 8b-9, 10",
+    "gospel": "Lk 2:36-40"
   }
 }

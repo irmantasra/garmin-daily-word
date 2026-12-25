@@ -1,17 +1,15 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "lt": {
-    "event": "gruodžio 24 d.",
-    "reading1": "2 Sam 7, 1-5. 8b-12. 14a. 16",
-    "psalm": "Ps 88 (89), 2-3. 4-5. 27 ir 29.",
-    "gospel": "Lk 1, 67-79",
-    "line": "Dėl širdingiausio mūsų Dievo gailestingumo mus aplankė šviesa iš aukštybių, kad apšviestų tūnančius tamsoje ir mirties ūksmėje, kad mūsų žingsnius pakreiptų į ramybės kelią ."
+    "event": "kristaus gimimas",
+    "reading1": "Iz 9, 1-3. 5-6",
+    "psalm": "Ps 95 (96), 1-2a. 2b-3. 11-12. 13",
+    "reading2": "Tit 2, 11-14",
+    "gospel": "Lk 2, 1-14",
+    "line": "Ryto ir dienos Mišioms imami čia pateikiami formuliarai, tačiau leidžiama skaitinius pasirinkti iš visų trejų Mišių, atsižvelgiant į bendruomenės dvasinius poreikius."
   },
-  "season": "lent",
+  "season": "festive",
   "en": {
-    "event": "Thursday of the Fourth Week of Advent",
-    "reading1": "2 Sm 7:1-5, 8b-12, 14a, 16",
-    "psalm": "Ps 89:2-3, 4-5, 27 and 29",
-    "gospel": "Lk 1:67-79"
+    "event": "The Nativity of the Lord (Christmas)"
   }
 }

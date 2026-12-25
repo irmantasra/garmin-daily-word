@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-24": {
-      "date": "2026-12-24",
-      "lt": {
-        "event": "gruodžio 24 d.",
-        "reading1": "2 Sam 7, 1-5. 8b-12. 14a. 16",
-        "psalm": "Ps 88 (89), 2-3. 4-5. 27 ir 29.",
-        "gospel": "Lk 1, 67-79",
-        "line": "Dėl širdingiausio mūsų Dievo gailestingumo mus aplankė šviesa iš aukštybių, kad apšviestų tūnančius tamsoje ir mirties ūksmėje, kad mūsų žingsnius pakreiptų į ramybės kelią ."
-      },
-      "season": "lent",
-      "en": {
-        "event": "Thursday of the Fourth Week of Advent",
-        "reading1": "2 Sm 7:1-5, 8b-12, 14a, 16",
-        "psalm": "Ps 89:2-3, 4-5, 27 and 29",
-        "gospel": "Lk 1:67-79"
-      }
-    },
     "2026-12-25": {
       "date": "2026-12-25",
       "lt": {
@@ -29,7 +12,7 @@
       },
       "season": "festive",
       "en": {
-        "error": "HTTP Error 403: Forbidden"
+        "event": "The Nativity of the Lord (Christmas)"
       }
     },
     "2026-12-26": {
@@ -110,6 +93,23 @@
         "psalm": "Ps 95 (96), 7-8a. 8b-9. 10",
         "gospel": "Lk 2, 36-40",
         "line": "Vaikelis augo ir stiprėjo; jis darėsi pilnas išminties, ir Dievo malonė buvo su juo."
+      },
+      "season": "festive",
+      "en": {
+        "event": "The Sixth Day in the Octave of Christmas",
+        "reading1": "1 Jn 2:12-17",
+        "psalm": "Ps 96:7-8a, 8b-9, 10",
+        "gospel": "Lk 2:36-40"
+      }
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "lt": {
+        "event": "gruodžio 31 d. kalėdų septintoji diena",
+        "reading1": "1 Jn 2, 18-21",
+        "psalm": "Ps 95 (96), 1-2. 11-12. 13",
+        "gospel": "Jn 1, 1-18",
+        "line": "Dievo niekas niekada nėra matęs, tiktai viengimis Sūnus – Dievas, Tėvo prieglobstyje esantis, mums jį atskleidė."
       },
       "season": "festive",
       "en": {
