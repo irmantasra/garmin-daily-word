@@ -1,20 +1,5 @@
 {
   "days": {
-    "2026-12-25": {
-      "date": "2026-12-25",
-      "lt": {
-        "event": "kristaus gimimas",
-        "reading1": "Iz 9, 1-3. 5-6",
-        "psalm": "Ps 95 (96), 1-2a. 2b-3. 11-12. 13",
-        "reading2": "Tit 2, 11-14",
-        "gospel": "Lk 2, 1-14",
-        "line": "Ryto ir dienos Mišioms imami čia pateikiami formuliarai, tačiau leidžiama skaitinius pasirinkti iš visų trejų Mišių, atsižvelgiant į bendruomenės dvasinius poreikius."
-      },
-      "season": "festive",
-      "en": {
-        "event": "The Nativity of the Lord (Christmas)"
-      }
-    },
     "2026-12-26": {
       "date": "2026-12-26",
       "lt": {
@@ -114,6 +99,25 @@
       "season": "festive",
       "en": {
         "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "lt": {
+        "event": "švč. mergelė marija, dievo gimdytoja",
+        "reading1": "Sk 6, 22-27",
+        "psalm": "Ps 66 (67), 2-3. 5. 6 ir 8",
+        "reading2": "Gal 4, 4-7",
+        "gospel": "Lk 2, 16-21",
+        "line": "Praslinkus aštuonioms dienoms, kai reikėjo apipjaustyti berniuką, jam buvo duotas Jėzaus vardas, kurį angelas buvo nurodęs dar prieš jo pradėjimą įsčiose."
+      },
+      "season": "festive",
+      "en": {
+        "event": "Solemnity of Mary, the Holy Mother of God",
+        "reading1": "Nm 6:22-27",
+        "psalm": "Ps 67:2-3, 5, 6, 8",
+        "reading2": "Gal 4:4-7",
+        "gospel": "Lk 2:16-21"
       }
     }
   }
