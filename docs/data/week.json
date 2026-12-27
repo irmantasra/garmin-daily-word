@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-26": {
-      "date": "2026-12-26",
-      "lt": {
-        "event": "Gruodžio 26 d., Šv. Steponas (Š)",
-        "reading1": "Apd 6, 8-10; 7, 54-59",
-        "psalm": "Ps 30, 3-4. 6. 8. 16-17",
-        "gospel": "Mt 10, 17-22",
-        "line": "Bet kas ištvers iki galo, bus išgelbėtas“."
-      },
-      "season": "festive",
-      "en": {
-        "event": "Feast of Saint Stephen, First Martyr",
-        "reading1": "Acts 6:8-10; 7:54-59",
-        "psalm": "Ps 31:3cd-4, 6 and 8ab, 16bc and 17",
-        "gospel": "Mt 10:17-22"
-      }
-    },
     "2026-12-27": {
       "date": "2026-12-27",
       "lt": {
@@ -98,7 +81,10 @@
       },
       "season": "festive",
       "en": {
-        "error": "HTTP Error 403: Forbidden"
+        "event": "The Seventh Day in the Octave of Christmas",
+        "reading1": "1 Jn 2:18-21",
+        "psalm": "Ps 96:1-2, 11-12, 13",
+        "gospel": "Jn 1:1-18"
       }
     },
     "2027-01-01": {
@@ -118,6 +104,23 @@
         "psalm": "Ps 67:2-3, 5, 6, 8",
         "reading2": "Gal 4:4-7",
         "gospel": "Lk 2:16-21"
+      }
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "lt": {
+        "event": "šiokiadieniai prieš kristaus apsireiškimą sausio 2 d.",
+        "reading1": "1 Jn 2, 22-28",
+        "psalm": "Ps 97 (98), 1. 2-3ab. 3cd-4",
+        "gospel": "Jn 1, 19-28",
+        "line": "O tarp jūsų stovi tas, kurio jūs nepažįstate, kuris po manęs ateis, – jam aš nevertas atrišti kurpių dirželio.“ Tai atsitiko Betanijoje, anapus jordano, kur Jonas krikštijo."
+      },
+      "season": "festive",
+      "en": {
+        "event": "Memorial of Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
+        "reading1": "1 Jn 2:22-28",
+        "psalm": "Ps 98:1, 2-3ab, 3cd-4",
+        "gospel": "Jn 1:19-28"
       }
     }
   }
