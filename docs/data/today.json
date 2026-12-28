@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "lt": {
-    "event": "šventoji šeima: jėzus, marija, juozapas",
-    "reading1": "Pr 15, 1-6; 21, 1-3",
-    "psalm": "Ps 104 (105), 1b-2. 3-4. 5-6. 8-9",
-    "reading2": "Žyd 11, 8. 11-12. 17-19",
-    "gospel": "Lk 2, 22. 39-40",
-    "line": "Vaikelis augo ir stiprėjo; jis darėsi pilnas išminties, ir Dievo malonė buvo su juo."
+    "event": "Gruodžio 28 d., Šv. Nekaltieji vaikeliai (S)",
+    "reading1": "1 Jn 1, 5-2, 2",
+    "psalm": "Ps 123, 2-8",
+    "gospel": "Mt 2, 13-18",
+    "line": "Tuomet išsipildė pranašo Jeremijo žodžiai: „Pasigirdo šauksmas Ramoje, garsios dejonės ir aimanos: tai Rachelė rauda savo vaikų: ir niekas jau jos nepaguos, nes jų nebėra“."
   },
   "season": "festive",
   "en": {
-    "event": "The Holy Family of Jesus, Mary and Joseph",
-    "reading1": "Sir 3:2-6, 12-14",
-    "psalm": "Ps 128:1-2, 3, 4-5.",
-    "reading2": "Col 3:12-21",
-    "gospel": "Lk 2:22-40"
+    "event": "Feast of the Holy Innocents, Martyrs",
+    "reading1": "1 Jn 1:5—2:2",
+    "psalm": "Ps 124:2-3, 4-5, 7cd-8",
+    "gospel": "Mt 2:13-18"
   }
 }
