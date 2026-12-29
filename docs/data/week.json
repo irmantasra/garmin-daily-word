@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-28": {
-      "date": "2026-12-28",
-      "lt": {
-        "event": "Gruodžio 28 d., Šv. Nekaltieji vaikeliai (S)",
-        "reading1": "1 Jn 1, 5-2, 2",
-        "psalm": "Ps 123, 2-8",
-        "gospel": "Mt 2, 13-18",
-        "line": "Tuomet išsipildė pranašo Jeremijo žodžiai: „Pasigirdo šauksmas Ramoje, garsios dejonės ir aimanos: tai Rachelė rauda savo vaikų: ir niekas jau jos nepaguos, nes jų nebėra“."
-      },
-      "season": "festive",
-      "en": {
-        "event": "Feast of the Holy Innocents, Martyrs",
-        "reading1": "1 Jn 1:5—2:2",
-        "psalm": "Ps 124:2-3, 4-5, 7cd-8",
-        "gospel": "Mt 2:13-18"
-      }
-    },
     "2026-12-29": {
       "date": "2026-12-29",
       "lt": {
@@ -121,6 +104,20 @@
         "psalm": "Ps 72:1-2, 7-8, 10-11, 12-13.",
         "reading2": "Eph 3:2-3a, 5-6",
         "gospel": "Mt 2:1-12"
+      }
+    },
+    "2027-01-04": {
+      "date": "2027-01-04",
+      "lt": {
+        "event": "šiokiadieniai prieš kristaus apsireiškimą sausio 4 d.",
+        "reading1": "1 Jn 3, 7-10",
+        "psalm": "Ps 97 (98), 1. 7-8. 9",
+        "gospel": "Jn 1, 35-42",
+        "line": "Jėzus pažvelgė į jį ir tarė: „Tu esi Simonas, Jono sūnus, o vadinsies Kefas“ (tai reiškia: „Petras – Uola“)."
+      },
+      "season": "festive",
+      "en": {
+        "error": "HTTP Error 403: Forbidden"
       }
     }
   }
