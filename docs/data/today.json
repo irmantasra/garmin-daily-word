@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "lt": {
-    "event": "gruodžio 30 d. kalėdų šeštoji diena",
-    "reading1": "1 Jn 2, 12-17",
-    "psalm": "Ps 95 (96), 7-8a. 8b-9. 10",
-    "gospel": "Lk 2, 36-40",
-    "line": "Vaikelis augo ir stiprėjo; jis darėsi pilnas išminties, ir Dievo malonė buvo su juo."
+    "event": "gruodžio 31 d. kalėdų septintoji diena",
+    "reading1": "1 Jn 2, 18-21",
+    "psalm": "Ps 95 (96), 1-2. 11-12. 13",
+    "gospel": "Jn 1, 1-18",
+    "line": "Dievo niekas niekada nėra matęs, tiktai viengimis Sūnus – Dievas, Tėvo prieglobstyje esantis, mums jį atskleidė."
   },
   "season": "festive",
   "en": {
-    "event": "The Sixth Day in the Octave of Christmas",
-    "reading1": "1 Jn 2:12-17",
-    "psalm": "Ps 96:7-8a, 8b-9, 10",
-    "gospel": "Lk 2:36-40"
+    "event": "The Seventh Day in the Octave of Christmas",
+    "reading1": "1 Jn 2:18-21",
+    "psalm": "Ps 96:1-2, 11-12, 13",
+    "gospel": "Jn 1:1-18"
   }
 }

@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-30": {
-      "date": "2026-12-30",
-      "lt": {
-        "event": "gruodžio 30 d. kalėdų šeštoji diena",
-        "reading1": "1 Jn 2, 12-17",
-        "psalm": "Ps 95 (96), 7-8a. 8b-9. 10",
-        "gospel": "Lk 2, 36-40",
-        "line": "Vaikelis augo ir stiprėjo; jis darėsi pilnas išminties, ir Dievo malonė buvo su juo."
-      },
-      "season": "festive",
-      "en": {
-        "event": "The Sixth Day in the Octave of Christmas",
-        "reading1": "1 Jn 2:12-17",
-        "psalm": "Ps 96:7-8a, 8b-9, 10",
-        "gospel": "Lk 2:36-40"
-      }
-    },
     "2026-12-31": {
       "date": "2026-12-31",
       "lt": {
@@ -118,6 +101,21 @@
         "reading1": "1 Jn 4:7-10",
         "psalm": "Ps 72:1-2, 3-4, 7-8",
         "gospel": "Mk 6:34-44"
+      }
+    },
+    "2027-01-06": {
+      "date": "2027-01-06",
+      "lt": {
+        "event": "kristaus apsireiškimas",
+        "reading1": "Iz 60, 1-6",
+        "psalm": "Ps 71 (72), 1-2. 7-8. 10-11. 12-13",
+        "reading2": "Ef 3, 2-3a. 5-6",
+        "gospel": "Mt 2, 1-12",
+        "line": "Sapne įspėti nebegrįžti pas Erodą, kitu keliu pasuko į savo kraštą."
+      },
+      "season": "festive",
+      "en": {
+        "error": "HTTP Error 403: Forbidden"
       }
     }
   }
