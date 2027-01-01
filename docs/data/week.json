@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-12-31": {
-      "date": "2026-12-31",
-      "lt": {
-        "event": "gruodžio 31 d. kalėdų septintoji diena",
-        "reading1": "1 Jn 2, 18-21",
-        "psalm": "Ps 95 (96), 1-2. 11-12. 13",
-        "gospel": "Jn 1, 1-18",
-        "line": "Dievo niekas niekada nėra matęs, tiktai viengimis Sūnus – Dievas, Tėvo prieglobstyje esantis, mums jį atskleidė."
-      },
-      "season": "festive",
-      "en": {
-        "event": "The Seventh Day in the Octave of Christmas",
-        "reading1": "1 Jn 2:18-21",
-        "psalm": "Ps 96:1-2, 11-12, 13",
-        "gospel": "Jn 1:1-18"
-      }
-    },
     "2027-01-01": {
       "date": "2027-01-01",
       "lt": {
@@ -116,6 +99,23 @@
       "season": "festive",
       "en": {
         "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    "2027-01-07": {
+      "date": "2027-01-07",
+      "lt": {
+        "event": "šiokiadieniai po kristaus apsireiškimo sausio 7 d. arba pirmadienis po kristaus apsireiškimo",
+        "reading1": "1 Jn 3, 22 - 4, 6",
+        "psalm": "Ps 2, 7-8. 10-11",
+        "gospel": "Mt 4, 12-17. 23-25",
+        "line": "Paskui jį sekė ištisi pulkai žmonių iš Galilėjos, Dekapolio, Jeruzalės, Judėjos ir Užjordanės."
+      },
+      "season": "festive",
+      "en": {
+        "event": "Thursday after Epiphany",
+        "reading1": "1 Jn 4:19–5:4",
+        "psalm": "Ps 72:1-2, 14 and 15bc, 17",
+        "gospel": "Lk 4:14-22"
       }
     }
   }
