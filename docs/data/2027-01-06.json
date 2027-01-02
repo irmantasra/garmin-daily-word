@@ -10,6 +10,9 @@
   },
   "season": "festive",
   "en": {
-    "error": "HTTP Error 403: Forbidden"
+    "event": "Wednesday after Epiphany",
+    "reading1": "1 Jn 4:11-18",
+    "psalm": "Ps 72:1-2, 10, 12-13",
+    "gospel": "Mk 6:45-52"
   }
 }

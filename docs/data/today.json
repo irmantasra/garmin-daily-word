@@ -1,19 +1,17 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "lt": {
-    "event": "švč. mergelė marija, dievo gimdytoja",
-    "reading1": "Sk 6, 22-27",
-    "psalm": "Ps 66 (67), 2-3. 5. 6 ir 8",
-    "reading2": "Gal 4, 4-7",
-    "gospel": "Lk 2, 16-21",
-    "line": "Praslinkus aštuonioms dienoms, kai reikėjo apipjaustyti berniuką, jam buvo duotas Jėzaus vardas, kurį angelas buvo nurodęs dar prieš jo pradėjimą įsčiose."
+    "event": "šiokiadieniai prieš kristaus apsireiškimą sausio 2 d.",
+    "reading1": "1 Jn 2, 22-28",
+    "psalm": "Ps 97 (98), 1. 2-3ab. 3cd-4",
+    "gospel": "Jn 1, 19-28",
+    "line": "O tarp jūsų stovi tas, kurio jūs nepažįstate, kuris po manęs ateis, – jam aš nevertas atrišti kurpių dirželio.“ Tai atsitiko Betanijoje, anapus jordano, kur Jonas krikštijo."
   },
   "season": "festive",
   "en": {
-    "event": "Solemnity of Mary, the Holy Mother of God",
-    "reading1": "Nm 6:22-27",
-    "psalm": "Ps 67:2-3, 5, 6, 8",
-    "reading2": "Gal 4:4-7",
-    "gospel": "Lk 2:16-21"
+    "event": "Memorial of Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
+    "reading1": "1 Jn 2:22-28",
+    "psalm": "Ps 98:1, 2-3ab, 3cd-4",
+    "gospel": "Jn 1:19-28"
   }
 }

@@ -1,24 +1,5 @@
 {
   "days": {
-    "2027-01-01": {
-      "date": "2027-01-01",
-      "lt": {
-        "event": "švč. mergelė marija, dievo gimdytoja",
-        "reading1": "Sk 6, 22-27",
-        "psalm": "Ps 66 (67), 2-3. 5. 6 ir 8",
-        "reading2": "Gal 4, 4-7",
-        "gospel": "Lk 2, 16-21",
-        "line": "Praslinkus aštuonioms dienoms, kai reikėjo apipjaustyti berniuką, jam buvo duotas Jėzaus vardas, kurį angelas buvo nurodęs dar prieš jo pradėjimą įsčiose."
-      },
-      "season": "festive",
-      "en": {
-        "event": "Solemnity of Mary, the Holy Mother of God",
-        "reading1": "Nm 6:22-27",
-        "psalm": "Ps 67:2-3, 5, 6, 8",
-        "reading2": "Gal 4:4-7",
-        "gospel": "Lk 2:16-21"
-      }
-    },
     "2027-01-02": {
       "date": "2027-01-02",
       "lt": {
@@ -66,7 +47,10 @@
       },
       "season": "festive",
       "en": {
-        "error": "HTTP Error 403: Forbidden"
+        "event": "Memorial of Saint Elizabeth Ann Seton, Religious",
+        "reading1": "1 Jn 3:22–4:6",
+        "psalm": "Ps 2:7bc-8, 10-12a",
+        "gospel": "Mt 4:12-17, 23-25"
       }
     },
     "2027-01-05": {
@@ -98,7 +82,10 @@
       },
       "season": "festive",
       "en": {
-        "error": "HTTP Error 403: Forbidden"
+        "event": "Wednesday after Epiphany",
+        "reading1": "1 Jn 4:11-18",
+        "psalm": "Ps 72:1-2, 10, 12-13",
+        "gospel": "Mk 6:45-52"
       }
     },
     "2027-01-07": {
@@ -116,6 +103,23 @@
         "reading1": "1 Jn 4:19–5:4",
         "psalm": "Ps 72:1-2, 14 and 15bc, 17",
         "gospel": "Lk 4:14-22"
+      }
+    },
+    "2027-01-08": {
+      "date": "2027-01-08",
+      "lt": {
+        "event": "šiokiadieniai po kristaus apsireiškimo sausio 8 d. arba antradienis po kristaus apsireiškimo",
+        "reading1": "1 Jn 4, 7-10",
+        "psalm": "Ps 71 (72), 1-2. 3-4ab. 7-8",
+        "gospel": "Mk 6, 34-44",
+        "line": "O duonos valgytojų buvo penki tūkstančiai vyrų."
+      },
+      "season": "festive",
+      "en": {
+        "event": "Friday after Epiphany",
+        "reading1": "1 Jn 5:5-13",
+        "psalm": "Ps 147:12-13, 14-15, 19-20",
+        "gospel": "Lk 5:12-16"
       }
     }
   }
